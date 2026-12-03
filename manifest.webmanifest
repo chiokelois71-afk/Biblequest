@@ -4,12 +4,11 @@
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b1220",
-  "theme_color": "#10182b",
-  "description": "Test your knowledge. Explore God's Word.",
+  "background_color": "#0a1021",
+  "theme_color": "#101a35",
   "icons": [
     {
-      "src": "./icon.svg",
+      "src": "icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"
